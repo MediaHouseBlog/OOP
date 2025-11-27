@@ -1,0 +1,6 @@
+Questions Will Only Include HTML & CSS , Java Script And OOP.
+
+
+OOP -20 Marks - 2 pillar(Theory) 2(Polymorphism AND Abstraction)(Conceptual)
+Java Script - console based
+HTML CSS - Java Script will not be included!(but you can add JS)
